@@ -5,7 +5,7 @@ const records=[
   "inventor": "",
   "filed": "",
   "priority": "",
-  "published": "",
+  "published": "2003-04-29",
   "status": "Expired - Lifetime",
   "expiry": "2020-10-26",
   "title": "Scanning electron microscope",
@@ -25,7 +25,8 @@ const records=[
   "expiry": "2021-11-02",
   "tags": "e",
   "vi": "Bố trí cực từ của vật kính SEM để tạo trường từ dưới đầu cực",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N23/00 G01N23/02 G01N23/04 H01J37/00 H01J37/02 H01J37/04 H01J37/10 H01J37/14 H01J37/141 H01J37/26 H01J37/28 H01J2237/00 H01J2237/244"
  },
  {
   "id": "US6798569B2",
@@ -39,7 +40,8 @@ const records=[
   "expiry": "2022-03-23",
   "tags": "o",
   "vi": "Dùng mẫu tham chiếu kiểm tra hoạt động của kính đồng tiêu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0052 G02B21/006 G02B21/0076"
  },
  {
   "id": "US7167305B2",
@@ -53,7 +55,8 @@ const records=[
   "expiry": "2023-08-08",
   "tags": "os",
   "vi": "Phối hợp bàn mẫu, bộ thu ảnh và bộ phát hiện tiêu điểm",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/241 G02B21/244 G02B21/36"
  },
  {
   "id": "US7009414B2",
@@ -67,7 +70,8 @@ const records=[
   "expiry": "2024-03-02",
   "tags": "p",
   "vi": "Đo đặc tính bề mặt qua tương tác điện giữa mẫu và đầu dò AFM",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01Q10/00 G01Q10/04 G01Q10/06 G01Q60/00 G01Q60/24 G01Q60/30"
  },
  {
   "id": "US7586688B2",
@@ -81,7 +85,8 @@ const records=[
   "expiry": "2025-11-02",
   "tags": "os",
   "vi": "Quan sát ảnh từ cảm biến qua màn hình thay cho thị kính",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/0008 G02B21/36 G02B21/361"
  },
  {
   "id": "US7321462B2",
@@ -95,7 +100,8 @@ const records=[
   "expiry": "2026-02-14",
   "tags": "ob",
   "vi": "Kính huỳnh quang đảo ngược kết hợp nguồn sáng truyền qua",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/0088 G02B21/16 G02B21/24 G02B21/26 G02B2207/00 G02B2207/113"
  },
  {
   "id": "US8634067B2",
@@ -109,7 +115,8 @@ const records=[
   "expiry": "2027-09-11",
   "tags": "o",
   "vi": "Phát hiện vật thể nhỏ bằng nguồn sáng phổ rộng và hệ đồng tiêu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0052"
  },
  {
   "id": "US7782539B2",
@@ -123,7 +130,8 @@ const records=[
   "expiry": "2028-11-06",
   "tags": "o",
   "vi": "Thiết kế vật kính nhúng dùng môi trường quang học giữa mẫu và thấu kính",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/33 G02B27/00 G02B27/0025 G02B27/0068"
  },
  {
   "id": "US8284484B2",
@@ -137,7 +145,8 @@ const records=[
   "expiry": "2029-08-01",
   "tags": "o",
   "vi": "Đưa chùm sáng vào đường quang đồng tiêu để chiếu riêng một vùng mẫu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0028 G02B21/0032 G02B21/0052 G02B21/0076 G02B26/00 G02B26/08 G02B26/0816 G02B23/00 G02B23/16"
  },
  {
   "id": "US8258448B2",
@@ -151,7 +160,8 @@ const records=[
   "expiry": "2030-11-20",
   "tags": "od",
   "vi": "Tăng tương phản bằng hình chiếu để điều khiển lấy nét tự động",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/241 G02B21/244 G02B21/245 G02B7/00 G02B7/28 G02B7/36"
  },
  {
   "id": "US12748128B2",
@@ -165,7 +175,8 @@ const records=[
   "expiry": "2031-08-22",
   "tags": "ds",
   "vi": "Đặt mẫu sát mảng điểm ảnh để thu thông tin ở khoảng cách rất nhỏ",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01Q60/00 G01Q60/18 G01Q60/20 G01N21/00 G01N21/62 G01N21/63 G01N21/64 G01N21/6408 G01N21/645 G01N21/6456 G01N21/6458 G02B21/00 G02B21/0004 G02B21/0008 G02B21/002 G02B21/36 H10F39/00 H10F39/10 H10F39/12 H10F39/18 G01N2201/00 G01N2201/06 G01N2201/062 G02B21/16"
  },
  {
   "id": "US9295376B2",
@@ -179,7 +190,8 @@ const records=[
   "expiry": "2032-08-26",
   "tags": "m",
   "vi": "Cửa sổ quang học cong lồi ở đầu thiết bị quan sát mô",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "A61B1/00 A61B1/002 A61B1/00163 A61B1/00188 G02B21/00 G02B21/0004 G02B21/0012 G02B21/06 G02B23/00 G02B23/24 G02B23/2407 G02B23/2423 A61B1/012 A61B1/015"
  },
  {
   "id": "US9195043B2",
@@ -193,7 +205,8 @@ const records=[
   "expiry": "2033-03-29",
   "tags": "ob",
   "vi": "Thu ảnh huỳnh quang với nguồn kích thích công suất thấp và mảng cảm biến",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0052 G02B21/0076 A61B5/00 A61B5/0059 A61B5/0071 A61B90/00 A61B90/20 G01N21/00 G01N21/62 G01N21/63 G01N21/64 G01N21/645 G01N21/6456 G01N21/6458 G02B21/0008 G02B21/008 G02B21/06 G02B21/16 G02B21/36 G02B21/361 G02B21/362 G02B21/365 G02B27/00 G02B27/10 G02B27/14 G02B27/141 G02B3/00 G02B3/0087 G06T7/00 G06T7/0002 G06T7/0012 H04N23/00 H04N23/56 H04N23/60"
  },
  {
   "id": "US9036021B2",
@@ -207,7 +220,8 @@ const records=[
   "expiry": "2034-01-23",
   "tags": "od",
   "vi": "Suy ra độ lệch nét từ khoảng cách giữa hai điểm sáng",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/02 G02B21/025 G02B21/0004 G02B21/0012 G02B21/24 G02B21/241 G02B21/245 G02B7/00 G02B7/28 G02B7/282 H04N7/00 H04N7/18"
  },
  {
   "id": "US10679763B2",
@@ -221,7 +235,8 @@ const records=[
   "expiry": "2035-05-17",
   "tags": "ds",
   "vi": "Tổng hợp ảnh chiếu nhiều góc trong miền Fourier bằng ptychography",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G06V20/693 G21K7/00 G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B27/00 G02B27/58 G06K9/00134 G02B21/0004 G02B21/002"
  },
  {
   "id": "US9939623B2",
@@ -235,7 +250,8 @@ const records=[
   "expiry": "2036-03-28",
   "tags": "ob",
   "vi": "Dùng ánh sáng truyền qua để lấy nét khi chụp ảnh phát quang",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/241 G02B21/244 G01N21/00 G01N21/62 G01N21/63 G01N21/64 G01N21/645 G01N21/6452 G01N21/6456 G01N21/6458 G02B21/06 G02B21/08 G02B21/086 G02B21/16 G02B21/26 G02B21/36 G02B21/365 G02B21/367 G02B7/00 G02B7/28 G02B7/36 G02B7/38"
  },
  {
   "id": "US7860292B2",
@@ -249,7 +265,8 @@ const records=[
   "expiry": "2025-05-27",
   "tags": "d",
   "vi": "Tạo và xem tiêu bản số ba chiều ở nhiều mặt phẳng nét",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B30/00 G02B30/50 G02B30/52 G06V20/00 G06V20/60 G06V20/64 H04N13/00 H04N13/30 H04N13/388 H04N13/395"
  },
  {
   "id": "US10458899B2",
@@ -263,7 +280,8 @@ const records=[
   "expiry": "2035-04-14",
   "tags": "ob",
   "vi": "Bố trí hệ quang để khảo sát nhiều mẫu bằng kính hiển vi",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/01 G01N21/13 G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0032 G02B21/0052 G02B21/0076 G02B21/06 G02B21/24 G02B21/26 G02B21/34 G02B21/36 G02B21/365 G02B21/367 G01N2021/135"
  },
  {
   "id": "US12300006B2",
@@ -277,7 +295,8 @@ const records=[
   "expiry": "2041-11-03",
   "tags": "ad",
   "vi": "Nhuộm ảo ảnh hiển vi bằng học sâu",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G06V20/698 G06F18/00 G06F18/20 G06F18/24 G06F18/241 G06F18/2413 G06F18/24133 G06F18/24137 G06T11/00 G06T11/10 G06T7/00 G06T7/0002 G06T7/0012 G06V10/00 G06V10/70 G06V10/764 G06V10/82 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/20 G06T2207/20084"
  },
  {
   "id": "US12106552B2",
@@ -291,7 +310,8 @@ const records=[
   "expiry": "2040-11-18",
   "tags": "ad",
   "vi": "Biến đổi ảnh pha không đánh dấu thành ảnh nhuộm số",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G06V10/00 G06V10/70 G06V10/82 G02B21/00 G02B21/06 G02B21/08 G02B21/14 G06F18/00 G06F18/20 G06F18/21 G06F18/214 G06F18/2148 G06F18/2155 G06N3/00 G06N3/02 G06N3/04 G06N3/0464 G06N3/0475 G06N3/08 G06N3/09 G06N3/094 G06V10/764 G06V20/00 G06V20/60 G06V20/69 G06V20/693 G06V20/698"
  },
  {
   "id": "US11893739B2",
@@ -305,7 +325,8 @@ const records=[
   "expiry": "2041-04-25",
   "tags": "ad",
   "vi": "Tạo ảnh nhuộm số từ dữ liệu huỳnh quang không đánh dấu",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G16H30/00 G16H30/40 G06F18/00 G06F18/20 G06F18/21 G06F18/214 G06F18/2155 G06N3/00 G06N3/02 G06N3/04 G06N3/0464 G06N3/0475 G06N3/048 G06N3/08 G06N3/084 G06N3/09 G06N3/094 G06N3/096 G06T1/00 G06T1/20 G06T7/00 G06T7/0002 G06T7/0012 G06T7/10 G06T7/11 G06V10/00 G06V10/70 G06V10/764 G06V10/765"
  },
  {
   "id": "US12327362B2",
@@ -319,7 +340,8 @@ const records=[
   "expiry": "2039-03-29",
   "tags": "ad",
   "vi": "Hệ thống nhuộm ảo từ ảnh huỳnh quang không đánh dấu",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G06F18/00 G06F18/20 G06F18/21 G06F18/214 G06F18/2155 G06N3/00 G06N3/02 G06N3/04 G06N3/0464 G06N3/0475 G06N3/048 G06N3/08 G06N3/084 G06N3/09 G06N3/094 G06N3/096 G06T1/00 G06T1/20 G06T7/00 G06T7/0002 G06T7/0012 G06T7/10 G06T7/11 G06V10/00 G06V10/70 G06V10/764 G06V10/765"
  },
  {
   "id": "CN117970595B",
@@ -333,7 +355,8 @@ const records=[
   "expiry": "2044-03-27",
   "tags": "ao",
   "vi": "Tự động lấy nét kính bằng mô hình học sâu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B7/00 G02B7/28 G02B7/36 G02B21/00 G02B21/24 G02B21/241 G02B21/244 G02B7/38"
  },
  {
   "id": "CN119719403B",
@@ -347,7 +370,8 @@ const records=[
   "expiry": "2044-09-18",
   "tags": "o",
   "vi": "Hệ kính hiển vi và chương trình điều khiển",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06F40/00 G06F40/20 G06F40/279 G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/008 G02B21/36 G02B21/365 G06F3/00 G06F3/16 G06F3/167 G06F40/30 G06N3/00 G06N3/02 G06N3/04 G06N3/042 G06N3/045 G06N3/08 G06T11/00 G06T11/60 G06T7/00 G06T7/0002 G06T7/0012 G06V10/00 G06V10/70 G06V10/77 G06V10/80 G06V10/82 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/30 G06T2207/30004 G06T2207/30024 G10L15/00 G10L15/08 G10L15/18 G10L15/1822 G10L15/26"
  },
  {
   "id": "US12379582B2",
@@ -361,7 +385,8 @@ const records=[
   "expiry": "2044-09-18",
   "tags": "o",
   "vi": "Hệ thống thu ảnh hiển vi và phương pháp vận hành",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06F40/00 G06F40/20 G06F40/279 G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/008 G02B21/36 G02B21/365 G06F3/00 G06F3/16 G06F3/167 G06F40/30 G06N3/00 G06N3/02 G06N3/04 G06N3/042 G06N3/045 G06N3/08 G06T11/00 G06T11/60 G06T7/00 G06T7/0002 G06T7/0012 G06V10/00 G06V10/70 G06V10/77 G06V10/80 G06V10/82 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/30 G06T2207/30004 G06T2207/30024 G10L15/00 G10L15/08 G10L15/18 G10L15/1822 G10L15/26"
  },
  {
   "id": "CN109507792B",
@@ -375,7 +400,8 @@ const records=[
   "expiry": "2038-12-27",
   "tags": "ao",
   "vi": "Học máy để tìm tiêu điểm trên kính quang học",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/241 G02B21/244"
  },
  {
   "id": "US12301990B2",
@@ -389,7 +415,8 @@ const records=[
   "expiry": "2041-11-27",
   "tags": "ao",
   "vi": "Mô hình học sâu điều khiển tiêu điểm",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H04N23/00 H04N23/60 H04N23/67 H04N23/675 G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B21/0004 G02B21/002 G02B21/0024 G02B21/008 G02B21/24 G02B21/241 G02B21/244 G02B21/26 G06N3/00 G06N3/02 G06N3/04 G06N3/0464 G06T7/00 G06T7/0002 G06T7/0012 G06T7/50 G06T7/55 G06T7/571 G06T7/80 H04N23/673 H04N23/80 H04N23/95 H04N23/958 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/20 G06T2207/20081"
  },
  {
   "id": "US10944896B2",
@@ -403,7 +430,8 @@ const records=[
   "expiry": "2038-01-02",
   "tags": "od",
   "vi": "Lấy nét từ một khung hình với nhiều đèn LED",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G02B21/00 G02B21/24 G02B21/241 G02B21/244 H04N5/232121 G02B21/06 G02B21/245 G02B21/36 G02B21/362 G02B21/365 G02B7/00 G02B7/28 G02B7/36 G02B7/365 G06N3/00 G06N3/02 G06N3/04 G06N3/0464 G06N3/08 G06N3/09 G06T3/00 G06T3/20 G06T7/00 G06T7/70 H04N23/00 H04N23/20 H04N23/60 H04N23/67 H04N23/671 H04N5/23212 H04N5/00 H04N5/30 H04N5/33 G02B21/02 G02B21/361 G06N3/045 G06N3/0454 G06T2207/00 G06T2207/10 G06T2207/10048 G06T2207/10056"
  },
  {
   "id": "US11340439B2",
@@ -417,7 +445,8 @@ const records=[
   "expiry": "2039-06-18",
   "tags": "od",
   "vi": "Điều khiển lấy nét hệ tạo ảnh hiển vi",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/241 G02B21/244 G02B21/26 G02B21/36 G02B21/365 G02B7/00 G02B7/28 G02B7/36 G02B7/38 G06T7/00 G06T7/0002 G06T7/80 G06T7/97 G06T2207/00 G06T2207/10 G06T2207/10141 G06T2207/10148 G06T2207/20 G06T2207/20021 G06T2207/20081 G06T2207/30 G06T2207/30168"
  },
  {
   "id": "CN117132646B",
@@ -431,7 +460,8 @@ const records=[
   "expiry": "2043-10-26",
   "tags": "ao",
   "vi": "Lấy nét tách pha kết hợp học sâu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06T7/00 G06T7/70 G02B21/00 G02B21/36 G02B21/365 G02B7/00 G02B7/28 G06V10/00 G06V10/10 G06V10/12 G06V10/14 G06V10/70 G06V10/766 G06V10/82 G06V20/00 G06V20/60 G06V20/69 G06V20/695 G06V20/698"
  },
  {
   "id": "CN119490679B",
@@ -445,7 +475,8 @@ const records=[
   "expiry": "2044-08-09",
   "tags": "f",
   "vi": "Màng bao gói thực phẩm có khả năng phân hủy",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "C08J5/00 C08J5/18 B65D65/00 B65D65/38 B65D65/46 B65D65/466 B65D81/00 B65D81/24 B65D81/28 C08B15/00 C08B15/02 C08J3/00 C08J3/24 C08J2301/00 C08J2301/04 C08K5/00 C08K5/04 C08K5/13 C08K5/16 C08K5/29 C08K5/31"
  },
  {
   "id": "CN111378209B",
@@ -459,7 +490,8 @@ const records=[
   "expiry": "2040-04-20",
   "tags": "f",
   "vi": "Vật liệu màng bao bì phân hủy sinh học",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "C08J5/00 C08J5/18 B65D65/00 B65D65/38 B65D65/46 B65D65/466 C12N1/00 C12N1/20 C12P19/00 C12P19/04 C08J2303/00 C08J2303/02 C08J2401/00 C08J2401/02 C08J2489/00 C08K3/00 C08K3/32 C08K2003/321 C08K2003/324 C08K2201/00 C08K2201/014 C08K5/00 C08K5/04 C08K5/05 C08K5/053 Y02A40/00 Y02A40/90 Y02W90/00 Y02W90/10"
  },
  {
   "id": "JP2782656B2",
@@ -543,7 +575,8 @@ const records=[
   "expiry": "2016-07-10",
   "tags": "bw",
   "vi": "Giám sát vi sinh vật gây trở ngại cho quá trình lọc",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "Y02W10/00 Y02W10/10"
  },
  {
   "id": "CN114723741B",
@@ -557,7 +590,8 @@ const records=[
   "expiry": "2036-04-22",
   "tags": "bd",
   "vi": "Hệ thống đếm khuẩn lạc tự động theo ảnh",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "C12M41/00 C12M41/30 C12M41/36 C12Q1/00 C12Q1/02 G06T7/00 G06T7/0002 G06T7/0012 G06T7/0014 G06T7/0016 G06T7/10 G06V20/00 G06V20/60 G06V20/69 G06V20/695 G06V20/698 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/30 G06T2207/30004 G06T2207/30024 G06T2207/30242"
  },
  {
   "id": "AU2021202750B2",
@@ -571,7 +605,8 @@ const records=[
   "expiry": "2036-04-22",
   "tags": "bd",
   "vi": "Hệ thống đếm khuẩn lạc tự động theo ảnh",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G06V20/698 C12M41/00 C12M41/30 C12M41/36 G06T7/00 G06T7/0002 G06T7/0012 G06T7/0014 G06T7/0016 C12Q1/00 C12Q1/02 G06T7/10 G06V20/695 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/30 G06T2207/30004 G06T2207/30024 G06T2207/30242"
  },
  {
   "id": "US10696938B2",
@@ -585,7 +620,8 @@ const records=[
   "expiry": "2036-06-27",
   "tags": "bd",
   "vi": "Xử lý ảnh để đếm khuẩn lạc tự động",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G06V20/698 G06T7/00 G06T7/0002 G06T7/0012 G06T7/0014 G06T7/0016 C12M41/00 C12M41/30 C12M41/36 C12Q1/00 C12Q1/02 G06K9/0014 G06K9/00147 G06T7/10 G06V20/695 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/30 G06T2207/30004 G06T2207/30024 G06T2207/30242"
  },
  {
   "id": "US12646173B2",
@@ -599,7 +635,8 @@ const records=[
   "expiry": "2043-10-21",
   "tags": "g",
   "vi": "Đánh giá sự nảy mầm của phấn hoa",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N15/00 G01N15/10 G01N15/14 G01N15/1468 G01N15/147 G06T7/00 G06T7/0002 G06T7/0012 G06T7/0014 G01N15/1429 G01N15/1433 G06V10/00 G06V10/70 G06V10/74 G06V10/75 G06V10/751 G06V10/764 G06V10/82 G01N2015/1493 G01N2015/1497 G06T2207/00 G06T2207/30 G06T2207/30181 G06T2207/30188"
  },
  {
   "id": "US11704919B2",
@@ -613,7 +650,8 @@ const records=[
   "expiry": "2041-11-26",
   "tags": "go",
   "vi": "Nhận diện cây ngô đơn bội bằng kính hiển vi độ phóng đại cao",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G01N21/00 G01N21/84 G06V20/00 G06V20/60 G06V20/69 G06V20/698 G01N1/00 G01N1/28 G01N1/286 G01N15/00 G01N15/10 G01N15/14 G01N15/1425 G01N15/1429 G01N15/1433 G02B21/00 G02B21/36 G02B21/365 G02B21/367 G01N15/01 G01N2001/2873 G01N2015/1006 G01N2021/8466"
  },
  {
   "id": "CN116296678B",
@@ -627,7 +665,8 @@ const records=[
   "expiry": "2043-03-17",
   "tags": "wg",
   "vi": "Thiết bị tự động theo dõi thực vật phù du",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G01N1/00 G01N1/28 G01N21/00 G01N21/01 G01N21/84 G01N21/88 G01N21/94 G06F16/00 G06F16/20 G06F16/25 G06F16/254 G06V10/00 G06V10/20 G06V10/26 G06V10/40 G06V10/56 G06V10/70 G06V10/77 G06V10/778"
  },
  {
   "id": "US12123838B2",
@@ -641,7 +680,8 @@ const records=[
   "expiry": "2040-12-08",
   "tags": "wb",
   "vi": "Phân tích tảo trong mẫu quan sát",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G06T7/00 G06T7/60 G06T7/62 G06T7/0002 G06T7/0012 G06T7/50 G06V20/00 G06V20/60 G06V20/69 G01N2021/8466 G01N21/88 G01N21/8851 G01N2021/8887 G06T2200/00 G06T2200/28 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/30 G06T2207/30004 G06T2207/30024 G06T2207/30108 G06T2207/30128 G06T2207/30204 G06T2207/30242"
  },
  {
   "id": "CN106872408B",
@@ -655,7 +695,8 @@ const records=[
   "expiry": "2037-04-26",
   "tags": "wd",
   "vi": "Thiết bị phát hiện sinh vật phù du bằng hình ảnh",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G01N21/00 G01N21/17 G01N21/41 G01N21/45 G01N21/453 G01N21/01 G01N21/84 G01N2021/0106 G01N2021/0112 G01N2021/8405 Y02A40/00 Y02A40/80 Y02A40/81"
  },
  {
   "id": "CN101975849B",
@@ -683,7 +724,8 @@ const records=[
   "expiry": "2044-08-02",
   "tags": "wd",
   "vi": "Sàng lọc hạt vi nhựa bằng hình ảnh siêu phổ",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G01N21/00 G01N21/62 G01N21/63 G01N21/64 G01N21/6428 G01N21/643 G01N21/645 G01N21/6456 G01N21/6458 G01N33/00 G01N33/44 G01N33/442 G01N2021/6417 G01N2021/6421 G01N2021/6439 G01N2201/00 G01N2201/06 G01N2201/061 G01N2201/06113"
  },
  {
   "id": "US12241825B2",
@@ -697,7 +739,8 @@ const records=[
   "expiry": "2043-05-09",
   "tags": "wd",
   "vi": "Thiết bị quang học phát hiện vi nhựa",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G01N15/00 G01N15/10 G01N15/14 G01N15/1434 G01N15/02 G01N15/0205 G01N15/0227 G01N15/1429 G01N15/1433 G01N15/1484 G02B21/00 G02B21/06 G02B21/36 G02B21/365 G06T7/00 G06T7/60 G06V20/00 G06V20/60 G06V20/69 G06V20/693 G01N2015/0038 G01N2015/0042 G01N2015/0053 G01N2015/0294 G01N2015/144 G01N2015/1486 G01N2015/1493"
  },
  {
   "id": "US10495863B2",
@@ -711,7 +754,8 @@ const records=[
   "expiry": "2035-08-02",
   "tags": "so",
   "vi": "Kính hiển vi di động phục vụ khảo sát tại chỗ",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/0008"
  },
  {
   "id": "US12118708B2",
@@ -725,7 +769,8 @@ const records=[
   "expiry": "2042-12-17",
   "tags": "v",
   "vi": "Phát hiện khuyết tật trên phiến bán dẫn",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06T7/00 G06T7/0002 G06T7/0004 G06T7/0008 H10P74/00 H10P74/20 H10P74/203 G06T7/0006 G06T7/10 G06T7/97 G06T2207/00 G06T2207/10 G06T2207/10024 G06T2207/10056 G06T2207/10061 G06T2207/20 G06T2207/20076 G06T2207/20081 G06T2207/20084 G06T2207/20212 G06T2207/20221 G06T2207/30 G06T2207/30108 G06T2207/30148"
  },
  {
   "id": "US10825650B2",
@@ -739,7 +784,8 @@ const records=[
   "expiry": "2039-06-03",
   "tags": "av",
   "vi": "Học máy hỗ trợ rà soát lỗi wafer",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06T7/00 G06T7/0002 G06T7/0004 G06T7/001 H01J37/00 H01J37/26 H01J37/28 G06N3/00 G06N3/02 G06N3/08 G01N21/00 G01N21/84 G01N21/88 G01N21/8851 G01N21/95 G01N21/9501 G01N21/9505 G06N20/00 G06N3/04 G06N3/045 G06N3/0464 G06N3/09 G06T7/10 G06T7/11 H01J37/02 H01J37/04 H01J37/153 H01J37/22"
  },
  {
   "id": "US12190036B2",
@@ -753,7 +799,8 @@ const records=[
   "expiry": "2040-11-24",
   "tags": "v",
   "vi": "Hệ thống đánh giá khuyết tật trên wafer bán dẫn",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06F30/00 G06F30/30 G06F30/36 G06F30/367 G06T7/00 G06T7/0002 G06F18/00 G06F18/20 G06F18/21 G06F18/214 G06F30/39 G06F30/392 G06N20/00 G06N3/00 G06N3/02 G06N3/04 G06N3/045 G06N3/0464 G06N3/08 G06N3/09 G06N5/00 G06N5/04 G06T7/0004 G06T7/001 G06T7/70 G06V10/00 G06V10/20 G06V10/25 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/10061 G06T2207/20 G06T2207/20081"
  },
  {
   "id": "US12394674B2",
@@ -767,7 +814,8 @@ const records=[
   "expiry": "2030-01-27",
   "tags": "v",
   "vi": "Máy kiểm tra phiến bán dẫn",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H01L22/20 H10P74/00 H10P74/23 G03F7/00 G03F7/70 G03F7/70483 G03F7/70605 G03F7/70616 G03F7/7065 G03F7/70681 G03F7/706831 G05B19/00 G05B19/02 G05B19/418 G05B19/41875 G01N21/00 G01N21/84 G01N21/88 G01N21/8851 G01N2021/8854 G01N2021/8861 G01N2021/8867"
  },
  {
   "id": "US11047806B2",
@@ -781,7 +829,8 @@ const records=[
   "expiry": "2038-09-15",
   "tags": "v",
   "vi": "Phát hiện lỗi và tối ưu cấu hình kiểm tra",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G01N21/9505 G01N21/956 G01N23/00 G01N23/02 G01N23/04 G01R31/00 G01R31/28 G01R31/282 G01R31/2831 G01R31/302 G01R31/308 G01R31/311 G06T7/00 G06T7/0002 G06T7/0004 G06T7/001 G01N21/01 G01N2021/0106 G01N2021/0118 G01N2021/0137"
  },
  {
   "id": "US6542236B1",
@@ -795,7 +844,8 @@ const records=[
   "expiry": "2019-08-27",
   "tags": "h",
   "vi": "Chiếu sáng và quan sát quang học mối hàn",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H05K13/00 H05K13/08 G01N21/00 G01N21/84 G01N21/88 G01N21/8806 G01N21/95 G01N21/956 G01N21/95684 H05K13/081 H05K13/0815 G01N2021/8835 G01N2021/95638 G01N2021/95646 G01N2201/00 G01N2201/06 G01N2201/061 G01N2201/06146 G01N2201/06153 G01N2201/062"
  },
  {
   "id": "US6246788B1",
@@ -809,7 +859,8 @@ const records=[
   "expiry": "2017-05-30",
   "tags": "h",
   "vi": "Kiểm tra quang học sản phẩm chế tạo",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G06T7/00 G06T7/0002 G06T7/0004 G06T7/0006 H10P74/00 H10P74/23 G06T2207/00 G06T2207/10 G06T2207/10141 G06T2207/10152 G06T2207/30 G06T2207/30108 G06T2207/30141 H10P74/20 H10P74/203"
  },
  {
   "id": "US7181058B2",
@@ -823,7 +874,8 @@ const records=[
   "expiry": "2021-07-03",
   "tags": "h",
   "vi": "Kiểm tra linh kiện đã gắn trên bảng mạch",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H05K13/00 H05K13/08 H05K13/081 H05K13/0817"
  },
  {
   "id": "US6580501B2",
@@ -837,7 +889,8 @@ const records=[
   "expiry": "2019-09-13",
   "tags": "h",
   "vi": "Thiết bị kiểm tra trực quan trong sản xuất điện tử",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01B11/00 G01B11/30 G01M11/00 G01M11/08 G01M11/081 G01N21/00 G01N21/84 G01N21/88 G01N21/8806 H05K13/00 H05K13/08 H05K13/081 H05K13/0817"
  },
  {
   "id": "US7203355B2",
@@ -851,7 +904,8 @@ const records=[
   "expiry": "2024-02-15",
   "tags": "h",
   "vi": "Hệ thống kiểm tra quang học tự động AOI",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N21/95607 G06T7/00 G06T7/0002 G06T7/0004"
  },
  {
   "id": "US7019895B2",
@@ -865,7 +919,8 @@ const records=[
   "expiry": "2022-11-15",
   "tags": "o",
   "vi": "Bàn mẫu cải thiện hiệu năng quang học",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/26 G02B21/06 G02B21/08 G02B21/086"
  },
  {
   "id": "US8537462B2",
@@ -879,7 +934,8 @@ const records=[
   "expiry": "2032-04-05",
   "tags": "o",
   "vi": "Cơ cấu bàn đặt mẫu hiển vi",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 G02B21/26 G02B21/16 G02B21/36 G02B21/365 G02B21/367 G02B27/00 G02B27/58"
  },
  {
   "id": "EP1549989B1",
@@ -893,7 +949,8 @@ const records=[
   "expiry": "2023-09-30",
   "tags": "o",
   "vi": "Thiết kế kính hiển vi của Leica",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24"
  },
  {
   "id": "JP4710113B2",
@@ -921,7 +978,8 @@ const records=[
   "expiry": "2034-11-13",
   "tags": "ob",
   "vi": "Cấu hình kính hiển vi chiếu sáng dạng tấm",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/06 G02B21/08 G02B27/00 G02B27/0025 G02B13/00 G02B13/0095 G02B13/18 G02B21/02 G02B21/33 G02B27/0068 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0052 G02B21/0076 G02B21/36 G02B21/365 G02B21/367"
  },
  {
   "id": "US10031325B2",
@@ -935,7 +993,8 @@ const records=[
   "expiry": "2035-02-19",
   "tags": "ob",
   "vi": "Phương pháp và cấu hình tạo ảnh tấm sáng",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/008 G02B21/0032 G02B21/0036 G02B21/0052 G02B21/006 G02B21/0076 G02B21/16 G02B21/36 G02B21/365 G02B21/367 G02B27/00 G02B27/0075 H04N25/00 H04N25/70 H04N25/71 H04N3/00 H04N3/02 H04N5/372"
  },
  {
   "id": "FR3031196B1",
@@ -949,7 +1008,8 @@ const records=[
   "expiry": "2034-12-29",
   "tags": "ob",
   "vi": "Thiết bị tạo ảnh hiển vi tấm sáng",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B21/16 G02B21/24"
  },
  {
   "id": "EP4127809B1",
@@ -963,7 +1023,8 @@ const records=[
   "expiry": "2040-03-31",
   "tags": "ob",
   "vi": "Kính tấm sáng và thao tác trên vùng mục tiêu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0032 G02B21/0036 G02B21/0044 G02B21/0052 G02B21/0076 G02B21/008 G02B21/36 G02B21/361 G02B21/365 G02B21/367"
  },
  {
   "id": "JP3737483B2",
@@ -977,7 +1038,8 @@ const records=[
   "expiry": "2021-10-29",
   "tags": "dos",
   "vi": "Camera hiển vi toàn nét thời gian thực",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B27/00 G02B27/0075 G02B7/00 G02B7/02 G02B7/04 G02B7/08 H04N23/00 H04N23/60 H04N23/67 H04N23/673 H04N23/80 H04N23/81"
  },
  {
   "id": "JP5854680B2",
@@ -991,7 +1053,8 @@ const records=[
   "expiry": "2031-07-25",
   "tags": "d",
   "vi": "Thiết bị thu nhận hình ảnh",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/24 G02B21/241 G02B21/244 G02B21/245 G02B21/367 H04N23/00 H04N23/60 H04N23/67 G01J9/00"
  },
  {
   "id": "JP3314513B2",
@@ -1019,7 +1082,8 @@ const records=[
   "expiry": "2039-03-13",
   "tags": "od",
   "vi": "Hệ thống và thiết bị tự động lấy nét",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B7/00 G02B7/28 G02B7/285 G02B21/00 G02B21/24 G02B21/241 G02B21/244 G02B21/02 G02B21/06 G02B21/245 G02B21/26 G02B21/36 G02B21/365 G06T7/00 G06T7/80"
  },
  {
   "id": "JP6325816B2",
@@ -1033,7 +1097,8 @@ const records=[
   "expiry": "2033-12-27",
   "tags": "o",
   "vi": "Quan sát và ghi hình phóng đại",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B21/0004 G02B21/0016 G02B21/02 G02B21/025 G02B21/06 G02B21/08 G02B21/082 G02B21/084 G02B21/361 G02B21/368"
  },
  {
   "id": "JP5566625B2",
@@ -1061,7 +1126,8 @@ const records=[
   "expiry": "2034-12-03",
   "tags": "o",
   "vi": "Bộ thu ảnh có cơ cấu dịch chuyển",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/362 G02B27/00 G02B27/64 G02B27/646 H04N23/00 H04N23/50 H04N25/00 H04N25/48"
  },
  {
   "id": "KR101004966B1",
@@ -1075,7 +1141,8 @@ const records=[
   "expiry": "2029-01-21",
   "tags": "p",
   "vi": "Tạo ảnh AFM tốc độ cao trong chất lỏng",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G01Q60/00 G01Q60/02 G01Q60/04 G01B11/00 G01B11/30 G01B11/306 G01Q60/24 G01Q60/36 G01Q60/363 G01R1/00 G01R1/02 G01R1/06 G01R1/067 G01R1/06711 G01R1/06716 G01R1/06727 G02B21/00 G02B21/32"
  },
  {
   "id": "KR102407818B1",
@@ -1089,7 +1156,8 @@ const records=[
   "expiry": "2036-01-26",
   "tags": "pv",
   "vi": "Bộ dầm đầu dò AFM phục vụ kiểm tra đế vật liệu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01Q60/00 G01Q60/24 G01Q60/28 H01L21/027 G01Q60/38 G01Q60/42 G01Q70/00 G01Q70/08 G01Q70/14 G01R1/00 G01R1/02 G01R1/06 G01R1/067 G01R1/073 H01L21/02422 H01L22/12 H01L22/24 H01L51/0043 H10D1/00 H10P72/00 H10P72/06 H10P72/0616 H10P74/00 H10P74/20 H10P74/203 H01L2924/364 H10B12/00 H10B12/01 H10B12/02 H10B12/05 H10B12/053 H10B12/30 H10B12/48 H10B12/482 H10B12/485"
  },
  {
   "id": "KR100992144B1",
@@ -1103,7 +1171,8 @@ const records=[
   "expiry": "2023-08-28",
   "tags": "p",
   "vi": "Kính hiển vi lực nguyên tử",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01Q60/00 G01Q60/24 G01Q10/00 G01Q20/00 G01Q20/02"
  },
  {
   "id": "KR100849391B1",
@@ -1117,7 +1186,8 @@ const records=[
   "expiry": "2025-07-14",
   "tags": "p",
   "vi": "Dầm đầu dò đọc và ghi trên kính hiển vi nguyên tử",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G01Q60/00 G01Q60/24 G01Q60/38 H10P32/00"
  },
  {
   "id": "KR101678041B1",
@@ -1131,7 +1201,8 @@ const records=[
   "expiry": "2030-02-17",
   "tags": "p",
   "vi": "Đo mẫu bằng kính hiển vi lực nguyên tử",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01Q60/00 G01Q60/24 G01Q10/00 G01Q10/04 B82Y35/00 G01B11/00 G01B11/24 G01Q60/32 G01Q60/34 G01Q60/38"
  },
  {
   "id": "KR100548724B1",
@@ -1145,7 +1216,8 @@ const records=[
   "expiry": "",
   "tags": "p",
   "vi": "Đo bằng kính AFM hai đầu dò",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "E02D29/00 E02D29/12 E02D29/128 B23C1/00 B23C1/02 B23C1/027 E02D2200/00 E02D2200/11"
  },
  {
   "id": "KR100634213B1",
@@ -1159,7 +1231,8 @@ const records=[
   "expiry": "2025-07-14",
   "tags": "ps",
   "vi": "Đầu truyền động và kính AFM cá nhân",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G01N1/00 G01N1/28 G01N1/2806 G01N29/00 G01N29/22 G01N29/24 G01N29/2437 G01N29/245 G01Q60/00 G01Q60/24 G01Q60/36 G01Q60/363"
  },
  {
   "id": "US11998023B2",
@@ -1173,7 +1246,8 @@ const records=[
   "expiry": "2042-03-24",
   "tags": "fc",
   "vi": "Trà tạo hình sử dụng cellulose vi sinh làm chất kết dính",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A23F3/00 A23F3/06 A23F3/14 A23L33/00 A23L33/10 A23L33/105 A23L33/135 A23L33/20 A23L33/21 A23L33/24 A23P30/00 A23P30/10"
  },
  {
   "id": "CN104231297B",
@@ -1201,7 +1275,8 @@ const records=[
   "expiry": "2043-10-08",
   "tags": "m",
   "vi": "Vật liệu băng phủ sử dụng cellulose vi khuẩn",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A61L15/00 A61L15/16 A61L15/22 A61L15/28 A61L15/18 A61L15/42 A61L15/44 A61L15/46 A61L2300/00 A61L2300/10 A61L2300/102 A61L2300/40 A61L2300/404 A61L2300/41 A61L2300/412"
  },
  {
   "id": "US7157109B2",
@@ -1215,7 +1290,8 @@ const records=[
   "expiry": "2025-01-10",
   "tags": "fc",
   "vi": "Đồ uống bổ sung nước và năng lượng từ nước dừa và nước trái cây",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "A23L2/00 A23L2/02 A23L2/52 A23L2/54 A23V2002/00"
  },
  {
   "id": "US9968122B1",
@@ -1229,7 +1305,8 @@ const records=[
   "expiry": "2037-03-03",
   "tags": "fc",
   "vi": "Bảo toàn đặc tính cảm quan của nước dừa trong chế biến",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A23L5/00 A23L5/20 A23L5/21 A23B70/00 A23B70/30 A23L2/00 A23L2/02 A23L2/70 A23L2/72 A23V2002/00"
  },
  {
   "id": "US8772003B2",
@@ -1243,7 +1320,8 @@ const records=[
   "expiry": "2032-01-09",
   "tags": "cb",
   "vi": "Màng cellulose vi khuẩn và các ứng dụng vật liệu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "C12P19/00 C12P19/04 A61P17/00"
  },
  {
   "id": "US9879295B2",
@@ -1257,7 +1335,8 @@ const records=[
   "expiry": "2033-12-27",
   "tags": "cb",
   "vi": "Cellulose vi khuẩn và vi sinh vật tạo cellulose",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "C12N1/00 C12N1/20 C12P19/00 C12P19/04 C08L1/00 C08L1/02 C12N1/205 C12P1/00 C12P1/04 C12R1/01 C12R2001/00 C12R2001/01 C12R2001/02 Y02E50/00 Y02E50/10"
  },
  {
   "id": "US9611495B2",
@@ -1271,7 +1350,8 @@ const records=[
   "expiry": "2033-12-27",
   "tags": "cb",
   "vi": "Cellulose vi khuẩn và vi sinh vật tạo cellulose",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "C12N1/00 C12N1/20 C12P19/00 C12P19/04 C08L1/00 C08L1/02 C12N1/205 C12P1/00 C12P1/04 C12R1/01 C12R2001/00 C12R2001/01 C12R2001/02 Y02E50/00 Y02E50/10"
  },
  {
   "id": "JP5752332B2",
@@ -1285,7 +1365,8 @@ const records=[
   "expiry": "2033-12-27",
   "tags": "cb",
   "vi": "Cellulose vi khuẩn và vi sinh vật tạo cellulose",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "C12N1/00 C12N1/20 C12P19/00 C12P19/04 C08L1/00 C08L1/02 C12N1/205 C12P1/00 C12P1/04 C12R2001/00 C12R2001/01 C12R2001/02 Y02E50/00 Y02E50/10"
  },
  {
   "id": "US8541001B2",
@@ -1299,7 +1380,8 @@ const records=[
   "expiry": "2030-05-17",
   "tags": "cw",
   "vi": "Vật liệu composite xanh trên nền cellulose vi khuẩn",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "C08L1/00 C08L1/02 C12N1/00 C12N1/20 C12P19/00 C12P19/04"
  },
  {
   "id": "EP2940145B1",
@@ -1313,7 +1395,8 @@ const records=[
   "expiry": "2033-12-27",
   "tags": "cb",
   "vi": "Cellulose vi khuẩn và vi sinh vật tạo cellulose",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "C12N1/00 C12N1/20 C12P19/00 C12P19/04 C08L1/00 C08L1/02 C12N1/205"
  },
  {
   "id": "US10552663B2",
@@ -1327,7 +1410,8 @@ const records=[
   "expiry": "2038-07-25",
   "tags": "ab",
   "vi": "Huấn luyện mô hình phân loại ảnh tế bào hiển vi số",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06N3/00 G06N3/02 G06N3/08 G06N3/09 G06K9/0014 G06F18/00 G06F18/20 G06F18/24 G06F18/241 G06F18/2413 G06F18/24133 G06F18/24137 G06F18/2414 G06K9/6267 G06N3/04 G06N3/045 G06N3/0454"
  },
  {
   "id": "US9830502B2",
@@ -1341,7 +1425,8 @@ const records=[
   "expiry": "2034-10-14",
   "tags": "bd",
   "vi": "Phân loại và nhận dạng từng tế bào trên ảnh",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06K9/00147 G06V30/00 G06V30/10 G06V30/19 G06V30/191 G06V30/19167 C12M1/00 C12M1/34 C12Q1/00 C12Q1/02"
  },
  {
   "id": "US10255693B2",
@@ -1355,7 +1440,8 @@ const records=[
   "expiry": "2037-05-31",
   "tags": "ad",
   "vi": "Huấn luyện và phân loại ảnh hiển vi số bằng học máy",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06V10/00 G06V10/70 G06V10/77 G06V10/774 G06V10/7747 G06F18/00 G06F18/20 G06F18/21 G06F18/214 G06F18/2148"
  },
  {
   "id": "US12124021B2",
@@ -1369,7 +1455,8 @@ const records=[
   "expiry": "2041-12-13",
   "tags": "ao",
   "vi": "Tích hợp mạng nơ-ron tích chập vào kính hiển vi",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B21/06 G06F18/00 G06F18/20 G06F18/24 G06F18/241 G06F18/2413 G06N3/00 G06N3/02 G06N3/04 G06N3/045 G06N3/0464"
  },
  {
   "id": "US6246785B1",
@@ -1383,7 +1470,8 @@ const records=[
   "expiry": "2017-04-25",
   "tags": "m",
   "vi": "Khảo sát mô và dịch cơ thể bằng kính tự động",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N15/00 G01N15/10 G01N15/14 G01N15/1429 G01N15/1433 G06V20/00 G06V20/60 G06V20/69 G01N2015/1488"
  },
  {
   "id": "US11287634B2",
@@ -1397,7 +1485,8 @@ const records=[
   "expiry": "2039-05-28",
   "tags": "od",
   "vi": "Phần mềm điều khiển kính hiển vi tự động",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06N3/00 G06N3/02 G06N3/08 G01N15/00 G01N15/10 G01N15/14 G01N15/1429 G01N15/1433 G02B21/00 G02B21/36 G02B21/365"
  },
  {
   "id": "US9984199B2",
@@ -1411,7 +1500,8 @@ const records=[
   "expiry": "2036-03-06",
   "tags": "bd",
   "vi": "Phân loại và định lượng các kiểu tế bào trên ảnh hiển vi",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06F19/18 G06F19/24 G16B20/00 G16B20/20 G16B40/00 G16B40/20"
  },
  {
   "id": "US8744164B2",
@@ -1425,7 +1515,8 @@ const records=[
   "expiry": "2032-08-14",
   "tags": "od",
   "vi": "Phân tích tự động ảnh hiển vi trường sáng",
-  "org": "Viện nghiên cứu"
+  "org": "Viện nghiên cứu",
+  "cpc": "G01N21/00 G01N21/62 G01N21/63 G01N21/64 G01N21/645 G01N21/6456 G01N21/6458 G06V20/00 G06V20/60 G06V20/69 G06V20/693"
  },
  {
   "id": "US12039719B2",
@@ -1439,7 +1530,8 @@ const records=[
   "expiry": "2041-04-16",
   "tags": "ad",
   "vi": "Phát hiện và phân loại đối tượng trên ảnh bằng học có giám sát",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06V20/00 G06V20/60 G06V20/69 G06T7/00 G06T7/0002 G06T7/0012 G01N21/00 G01N21/62 G01N21/63 G01N21/64 G01N21/6428 G06V20/698 G16B40/00 G16B40/30 G01N2021/6439 G06T2207/00 G06T2207/10 G06T2207/10056 G06T2207/20 G06T2207/20081 G06T2207/20084 G06T2207/30 G06T2207/30004 G06T2207/30024"
  },
  {
   "id": "US8666140B2",
@@ -1453,7 +1545,8 @@ const records=[
   "expiry": "2032-02-22",
   "tags": "v",
   "vi": "Phương pháp và hệ thống tìm lỗi trên wafer",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06T7/00 G06T7/0002 G06T7/0004 G06T7/001 G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G01N21/956 G01N21/95607 G01N21/8851 G01N2021/8854 G01N2021/8861 G01N2021/8864 G06T2207/00 G06T2207/30 G06T2207/30108 G06T2207/30148"
  },
  {
   "id": "US9025854B2",
@@ -1467,7 +1560,8 @@ const records=[
   "expiry": "2032-02-04",
   "tags": "v",
   "vi": "Thiết bị kiểm tra khuyết tật phiến bán dẫn",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G01N21/9505 H10P74/00 G06T7/00 G06T7/0002 G06T7/0004 G06T7/001 G06T7/10 G06T7/136 H01L22/12 H04N23/00 H04N23/20 H04N23/70 H04N23/73 H10P74/20 H10P74/203 G06T2207/00 G06T2207/10 G06T2207/10048 G06T2207/10141 G06T2207/10144 G06T2207/10152 G06T2207/20148 G06T2207/30 G06T2207/30108 G06T2207/30148"
  },
  {
   "id": "US8885158B2",
@@ -1481,7 +1575,8 @@ const records=[
   "expiry": "2032-04-28",
   "tags": "v",
   "vi": "Điều chỉnh bước quét khi kiểm tra bề mặt",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G01N21/956 G01N2201/00 G01N2201/06 G01N2201/061 G01N2201/06113 G01N2201/10 G01N2201/103"
  },
  {
   "id": "US9773641B2",
@@ -1495,7 +1590,8 @@ const records=[
   "expiry": "2032-08-23",
   "tags": "v",
   "vi": "Thiết bị quan sát khuyết tật",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H01J37/00 H01J37/26 H01J37/261 G01N21/00 G01N21/84 G01N21/88 G01N21/8806 G01N21/95 G01N21/9501"
  },
  {
   "id": "US8711348B2",
@@ -1509,7 +1605,8 @@ const records=[
   "expiry": "2032-10-15",
   "tags": "v",
   "vi": "Phương pháp kiểm tra wafer",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H10P74/00 G01N23/00 G01N23/22 G01N23/225 G01N23/2251 G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G01N21/956 G01N21/95607 G06T7/00 G06T7/0002 G06T7/0004 G06T7/001 G06T2207/00 G06T2207/30 G06T2207/30108 G06T2207/30148"
  },
  {
   "id": "US9068917B1",
@@ -1523,7 +1620,8 @@ const records=[
   "expiry": "2032-04-28",
   "tags": "v",
   "vi": "Hệ thống kiểm tra mẫu trong sản xuất",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501 G01N21/8806 G01N21/956 G01N2021/8822 G01N2021/8825"
  },
  {
   "id": "US8761518B2",
@@ -1537,7 +1635,8 @@ const records=[
   "expiry": "2032-07-09",
   "tags": "v",
   "vi": "Thiết bị kiểm tra mẫu hình",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N21/95607 G01B11/00 G01B11/30 G03F1/00 G03F1/68 G03F1/82 G03F1/84"
  },
  {
   "id": "US8736832B2",
@@ -1551,7 +1650,8 @@ const records=[
   "expiry": "2032-11-16",
   "tags": "v",
   "vi": "Phát hiện loại khuyết tật cụ thể bằng phần mềm",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/9501"
  },
  {
   "id": "US9208552B2",
@@ -1565,7 +1665,8 @@ const records=[
   "expiry": "2032-09-19",
   "tags": "v",
   "vi": "Kiểm tra mặt nạ quang khắc kết hợp nhiều phương thức",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06T7/00 G06T7/0002 G06T7/0004 G06T7/001 G06T2207/00 G06T2207/20 G06T2207/20004 G06T2207/20012 G06T2207/30 G06T2207/30108 G06T2207/30148"
  },
  {
   "id": "US8902428B2",
@@ -1579,7 +1680,8 @@ const records=[
   "expiry": "2032-09-09",
   "tags": "v",
   "vi": "Đo tỷ phần tinh thể trên wafer silic đúc",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/17 G01N21/59"
  },
  {
   "id": "US9952162B2",
@@ -1593,7 +1695,8 @@ const records=[
   "expiry": "2035-07-09",
   "tags": "h",
   "vi": "Kiểm tra quang học bản mạch in PCB",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N2021/95638 G01N21/8806"
  },
  {
   "id": "US9250198B2",
@@ -1607,7 +1710,8 @@ const records=[
   "expiry": "2034-05-04",
   "tags": "h",
   "vi": "Thiết bị kiểm tra bảng mạch",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N21/95684 G01N2021/95638 H05K3/00 H05K3/30 H05K3/32 H05K3/34 H05K3/341 H05K3/3431 H05K3/3436 H05K3/3484 H05K3/3465 H05K3/3485"
  },
  {
   "id": "US10527559B2",
@@ -1621,7 +1725,8 @@ const records=[
   "expiry": "2034-12-24",
   "tags": "h",
   "vi": "Kiểm tra quang học bản mạch in PCB",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N2021/95638 G01N21/8806"
  },
  {
   "id": "US6710867B2",
@@ -1635,7 +1740,8 @@ const records=[
   "expiry": "2020-08-22",
   "tags": "h",
   "vi": "Đo cấu trúc bề mặt ba chiều",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01N21/00 G01B11/00 G01B11/24 G01B11/30 G01B11/306 G01N21/84 G01N21/88 H05K13/00 H05K13/08 H05K13/081 H05K13/0817 H05K3/00 H05K3/30 H05K3/32 H05K3/34 H05K3/3465 H05K3/3485"
  },
  {
   "id": "DE112011104727B4",
@@ -1649,7 +1755,8 @@ const records=[
   "expiry": "2031-03-18",
   "tags": "h",
   "vi": "Hiển thị kết quả kiểm tra bảng mạch",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01B11/00 G01B11/24 G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N21/95684 G06T7/00 G06T7/0002 G06T7/0004 H05K1/00 H05K1/02 H05K1/0266 H05K1/0269 G01N2021/95638 G01N2021/95646 G06T2207/00 G06T2207/30 G06T2207/30108 G06T2207/30152"
  },
  {
   "id": "JP5365643B2",
@@ -1663,7 +1770,8 @@ const records=[
   "expiry": "2031-01-13",
   "tags": "h",
   "vi": "Kiểm tra chất lượng hàn trên bo mạch",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G01B11/00 G01B11/24 G01N21/00 G01N21/84 G01N21/88 G01N21/95 G01N21/956 G01N21/95684 H05K1/00 H05K1/02 H05K1/0266 H05K1/0269 H05K13/00 H05K13/08 H05K13/081 H05K13/0817 H05K13/083 H05K3/00 H05K3/30 H05K3/32 H05K3/34 H05K3/3465 H05K3/3485"
  },
  {
   "id": "US9058518B2",
@@ -1677,7 +1785,8 @@ const records=[
   "expiry": "2031-11-05",
   "tags": "g",
   "vi": "Phân tích phổ để phân loại cấu trúc hạt",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06K9/00536 A01G7/00 G01N21/00 G01N21/17 G01N21/25 G01N21/31 G01N21/35 G01N21/3563"
  },
  {
   "id": "US8253054B2",
@@ -1691,7 +1800,8 @@ const records=[
   "expiry": "2030-08-27",
   "tags": "g",
   "vi": "Thiết bị phân loại vật liệu thực vật",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "B07C5/00 B07C5/34 B07C5/342"
  },
  {
   "id": "US8965101B2",
@@ -1705,7 +1815,8 @@ const records=[
   "expiry": "2028-05-29",
   "tags": "g",
   "vi": "Máy phân loại hạt giống",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "B07C5/00 B07C5/04 B07C5/10 B07C5/34 B07C5/342 B07C5/3422 B07C5/3425 G01J3/00 G01J3/02 G01J3/10 G01N21/00 G01N21/17 G01N21/25 G01N21/251 G01N21/253 G01N21/62 G01N21/63 G01N21/64 G01N21/6428 G01N21/645 G01N21/6452 G01N21/6456 G01N21/84 G01N21/85"
  },
  {
   "id": "US9156064B2",
@@ -1719,7 +1830,8 @@ const records=[
   "expiry": "2030-02-17",
   "tags": "g",
   "vi": "Phân loại vật liệu thực vật",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "B07C5/00 B07C5/34 B07C5/342"
  },
  {
   "id": "US9578797B2",
@@ -1733,7 +1845,8 @@ const records=[
   "expiry": "2033-10-20",
   "tags": "gd",
   "vi": "Đánh giá nảy mầm tự động bằng ảnh quang học",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A01C1/00 A01C1/02 A01C1/025 A01G7/00"
  },
  {
   "id": "US8028469B2",
@@ -1747,7 +1860,8 @@ const records=[
   "expiry": "2028-03-11",
   "tags": "g",
   "vi": "Hệ thống tự động lấy và kiểm tra mẫu hạt",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A01C1/00 A01C1/02 A01C1/025 C12Q1/00 C12Q1/68 C12Q1/6876 C12Q1/6888 C12Q1/6895 G01N1/00 G01N1/02 G01N1/04 G01N1/28 G01N1/286 G01N15/00 G01N15/10 G01N15/14 G01N15/1429 G01N15/1433 G01N15/1456 G01N15/1459 C12Q2600/00 C12Q2600/13 G01N15/149 G01N2015/0019"
  },
  {
   "id": "US8605149B2",
@@ -1761,7 +1875,8 @@ const records=[
   "expiry": "2032-08-13",
   "tags": "g",
   "vi": "Phân loại hạt theo tín hiệu phổ",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A01G7/00 G01N21/00 G01N21/17 G01N21/25 G01N21/31 G01N21/35 G01N21/3563 G01N21/359 G01N21/55 G01N21/62 G01N21/63 G01N21/64 G01N21/645 G01N21/6456 G01N21/6486"
  },
  {
   "id": "US10107746B2",
@@ -1775,7 +1890,8 @@ const records=[
   "expiry": "2036-01-05",
   "tags": "bw",
   "vi": "Đo tế bào dòng chảy dạng nhúng",
-  "org": "Đại học"
+  "org": "Đại học",
+  "cpc": "G01N21/00 G01N21/17 G01N21/47 G01N21/49 G01N15/00 G01N15/10 G01N15/14 G01N15/1434 G01N15/1456 G01N15/1459 G01N2015/1006"
  },
  {
   "id": "US9540632B2",
@@ -1789,7 +1905,8 @@ const records=[
   "expiry": "2035-02-05",
   "tags": "w",
   "vi": "Thiết bị phân tách sinh vật phù du",
-  "org": "Khác"
+  "org": "Khác",
+  "cpc": "C12N13/00 C12M47/00 C12M47/02 C12N1/00 C12N1/02 C12N1/10 C12N1/12 C12N1/20"
  },
  {
   "id": "CN103140789B",
@@ -1803,7 +1920,8 @@ const records=[
   "expiry": "2031-08-19",
   "tags": "os",
   "vi": "Kính hiển vi kỹ thuật số",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/367 G02B21/361"
  },
  {
   "id": "CN104111524B",
@@ -1817,7 +1935,8 @@ const records=[
   "expiry": "2034-04-17",
   "tags": "od",
   "vi": "Tối ưu quy trình làm việc với kính số",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/24 H04N23/00 H04N23/60 H04N23/66 H04N23/663 G02B21/36 G02B21/365"
  },
  {
   "id": "CN102636871B",
@@ -1845,7 +1964,8 @@ const records=[
   "expiry": "2031-06-13",
   "tags": "os",
   "vi": "Tạo ảnh hiển vi lập thể kỹ thuật số",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H04N13/00 H04N13/20 H04N13/204 H04N13/239 G02B21/00 G02B21/36 G02B21/365 G02B21/367 H04N13/10 H04N13/106 H04N13/15 G02B21/18 G02B21/20 G02B21/22 H04N13/139"
  },
  {
   "id": "CN113841077B",
@@ -1859,7 +1979,8 @@ const records=[
   "expiry": "2040-04-08",
   "tags": "os",
   "vi": "Kính hiển vi hỗ trợ tự học",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/36 G02B21/365 G02B21/368 G02B25/00 G02B25/001 G09B19/00 G09B19/24 G09B5/00 G09B5/06"
  },
  {
   "id": "US10182714B2",
@@ -1873,7 +1994,8 @@ const records=[
   "expiry": "2036-05-17",
   "tags": "m",
   "vi": "Hiệu chỉnh ảnh cắt lớp quang học OCT",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A61B3/00 A61B3/0016 A61B3/0025 A61B3/10 A61B3/102 A61B3/12 A61B3/1225 A61B3/13 A61B3/14 A61B5/00 A61B5/0033 A61B5/0035 A61B5/0059 A61B5/0062 A61B5/0066 A61B5/05 A61B5/055 A61B5/72 A61B5/7203 A61B5/7217 A61B90/00 A61B90/20 G01B9/00 G01B9/02 G01B9/02015 G01B9/02029 G01B9/0203 G01B9/02083 G01B9/02087"
  },
  {
   "id": "US9770235B2",
@@ -1887,7 +2009,8 @@ const records=[
   "expiry": "2035-05-11",
   "tags": "m",
   "vi": "Lắp ráp dụng cụ vi phẫu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A61B17/00 A61B17/02 A61B17/0218 A61B17/28 A61B17/29 A61B2017/0046 A61B2017/00477 A61B2017/00526 A61B2017/2901 A61B2017/2902 A61B2017/2926 A61B2017/2927 A61B2017/2931 Y10T29/00 Y10T29/49 Y10T29/49826"
  },
  {
   "id": "US10616491B2",
@@ -1901,7 +2024,8 @@ const records=[
   "expiry": "2035-02-04",
   "tags": "m",
   "vi": "Ống nội soi với camera xoay",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H04N23/00 H04N23/60 H04N23/69 H04N5/23296 A61B1/00 A61B1/00064 A61B1/00071 A61B1/0008 A61B1/00096 A61B1/0011 A61B1/00163 A61B1/00174 A61B1/00183 A61B1/04 A61B1/045 A61B1/05 A61B1/051 A61B1/12 A61B1/126 H04N23/50 H04N23/51 H04N23/54"
  },
  {
   "id": "US7602996B2",
@@ -1915,7 +2039,8 @@ const records=[
   "expiry": "2026-05-06",
   "tags": "o",
   "vi": "Hệ thống hiển vi và phương pháp vận hành",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/36 G02B21/365 G02B21/0004 G02B21/002"
  },
  {
   "id": "US7335898B2",
@@ -1929,7 +2054,8 @@ const records=[
   "expiry": "2026-01-30",
   "tags": "ob",
   "vi": "Kính hiển vi huỳnh quang đồng tiêu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/002 G02B21/0024 G02B21/0052 G02B21/0076 G02B21/0036 G02B21/0064 G02B21/008 G02B21/0084"
  },
  {
   "id": "US7453631B2",
@@ -1943,7 +2069,8 @@ const records=[
   "expiry": "2026-08-01",
   "tags": "m",
   "vi": "Thiết bị tạo ảnh y tế ba chiều",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "A61B90/00 A61B90/36 H04N13/00 H04N13/20 H04N13/204 H04N13/239 A61B90/20"
  },
  {
   "id": "US7594188B2",
@@ -1957,7 +2084,8 @@ const records=[
   "expiry": "2026-04-16",
   "tags": "m",
   "vi": "Trình đơn vận hành kính vi phẫu",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B7/00 G02B7/001 G02B21/00 G02B21/0004 G02B21/0012 G02B21/36"
  },
  {
   "id": "US7233436B2",
@@ -1971,7 +2099,8 @@ const records=[
   "expiry": "2026-01-14",
   "tags": "os",
   "vi": "Thanh trượt định vị nhiều phần tử quang học",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B21/00 G02B21/0004 G02B21/0088 G02B21/24"
  },
  {
   "id": "US7257268B2",
@@ -1985,7 +2114,8 @@ const records=[
   "expiry": "2026-03-03",
   "tags": "d",
   "vi": "Nhận dạng mẫu hình trong ảnh",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G06T9/00 G06T9/008 G06F18/00 G06F18/20 G06F18/23 G06T9/40 G06V10/00 G06V10/70 G06V10/762 G06V20/00 G06V20/60 G06V20/69 G06V20/698 H04N19/00 H04N19/90 H04N19/94 H04N19/96"
  },
  {
   "id": "US7515350B2",
@@ -1999,7 +2129,8 @@ const records=[
   "expiry": "2026-04-30",
   "tags": "o",
   "vi": "Thấu kính thay đổi tiêu cự",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "G02B26/00 G02B26/004 G02B26/005 G02B3/00 G02B3/12 G02B3/14"
  },
  {
   "id": "US7355174B2",
@@ -2013,6 +2144,7 @@ const records=[
   "expiry": "2026-02-04",
   "tags": "e",
   "vi": "Nguồn phát chùm hạt tích điện và hiệu chỉnh trục quang",
-  "org": "Doanh nghiệp"
+  "org": "Doanh nghiệp",
+  "cpc": "H01J37/00 H01J37/26 H01J37/261 H01J37/265 H01J2237/00 H01J2237/15 H01J2237/1501 H01J2237/26 H01J2237/28 H01J2237/30 H01J2237/304"
  }
 ];

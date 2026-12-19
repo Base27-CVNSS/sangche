@@ -43,15 +43,18 @@ $('title').textContent=medical?'Y học & thiết bị y tế':'Hiển vi & côn
 $('subtitle').textContent=number(data.size)+' hồ sơ trong thư viện · '+($('country').options.length-1)+' cơ quan cấp · Đối chiếu ban đầu 19/12/2026';
 $('world').href=gp((medical?topics.m[1]:tag?topics[tag][1]:q.length?'':core)+' '+val('q').trim())+(cc?'&country='+cc:'');
 $('home').className=medical?'':'on';$('med').className=medical?'on':'';$('saved').textContent=(stars?'★ ':'☆ ')+'Đã lưu ('+saved.size+')';$('saved').className=stars?'on':'';
-const cnt={},ys={},out=[];let n=0;
+const cnt={},ys={},out=[];let n=0;const totals=[0,0,0,0];
 for(const r of data.values()){
-if(r.tags.includes('m')!==medical||stars&&!saved.has(r.id)||cc&&cc!==r.cc||org&&org!==r.org||st!==''&&+st!==r.st||!q.every(t=>r.key.includes(t)))continue;
+if(r.tags.includes('m')!==medical)continue;
+if(r.st<3)totals[r.st]++;else if(r.st<5)totals[3]++;
+if(stars&&!saved.has(r.id)||cc&&cc!==r.cc||org&&org!==r.org||st!==''&&+st!==r.st||!q.every(t=>r.key.includes(t)))continue;
 if(period&&(!r.yr||(period==='main'?r.yr<2026||r.yr>2036:period==='old'?r.yr>=2026:r.yr<=2036)))continue;
 n++;for(const k of r.tags)cnt[k]=(cnt[k]||0)+1;
 if(tag&&!r.tags.includes(tag))continue;
 if(r.yr)ys[r.yr]=(ys[r.yr]||0)+1;
 if(!year||year===r.yr)out.push(r)
 }
+$('quick').innerHTML=[1,0,2].map(k=>'<button data-st="'+k+'" class="'+(st===String(k)?'on':'')+'">'+states[k]+' · '+number(totals[k])+'</button>').join('')+'<span class="muted">Tổng theo chuyên đề · '+totals[3]+' cần đối chiếu</span>';
 const years=Array.from({length:11},(_,i)=>String(i+2026)),max=Math.max(1,...years.map(y=>ys[y]||0));
 $('years').innerHTML=years.map(y=>'<button data-year="'+y+'" class="'+(year===y?'on':'')+'"><b>'+number(ys[y]||0)+'</b><i style="height:'+((ys[y]||0)*38/max+2)+'px"></i>'+y+'</button>').join('');
 $('topics').innerHTML=['',...Object.keys(topics).filter(k=>(k==='m')===medical)].map(k=>'<button data-topic="'+k+'" class="'+(tag===k?'on':'')+'">'+(k?topics[k][0]:'Tất cả chuyên môn')+'<b>'+number(k?cnt[k]||0:n)+'</b></button>').join('');
@@ -75,7 +78,7 @@ function openRecord(id){
 const r=data.get(id);if(!r)return;
 let note=notes[id]||(r.tags.includes('a')?'Kiểm tra đầu vào, nhãn huấn luyện và đầu ra mô hình. Đối chiếu kết quả với ảnh gốc, đặc biệt khi mô hình tổng hợp chi tiết mới.':r.tags.includes('c')?'Phân biệt nguyên liệu nước dừa, sản phẩm thạch dừa và vật liệu BC. Nhãn Atlas Coco thể hiện liên quan chủ đề, không xác nhận tất cả đều dùng nước dừa.':'Đối chiếu từng đặc điểm trong yêu cầu bảo hộ độc lập với thiết kế nghiên cứu. Kiểm tra các văn bằng cùng họ ở thị trường dự kiến.');
 let fields=[['Số công bố',id],['Cơ quan',r.cc],['Chủ đơn ban đầu',r.owner],['Tác giả đầu danh sách',r.inventor],['Ngày ưu tiên',fmt(r.priority)],['Ngày nộp',fmt(r.filed)],['Ngày công bố',fmt(r.published)],['Trạng thái nguồn',r.status||'Chưa xác nhận'],['Chuyên môn',Array.from(r.tags,k=>topics[k][0]).join(' · ')]];
-if(r.bulk)fields.push(['Họ sáng chế',r.family],['CPC',r.cpc],['Năm nộp + 20',r.horizon+' (chỉ để sàng lọc)']);
+if(!r.bulk&&r.cpc)fields.push(['Mã phân loại (trích)',r.cpc]);if(r.bulk)fields.push(['Họ sáng chế',r.family],['CPC',r.cpc],['Năm nộp + 20',r.horizon+' (chỉ để sàng lọc)']);
 $('body').innerHTML=badge(r)+'<h2>'+esc(r.vi||r.title)+'</h2><p>'+esc(r.title)+'</p><dl>'+fields.map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v||'Chưa rõ')+'</dd>').join('')+'</dl><p class="tip">'+note+'</p><p class="muted">'+(r.st===2?'Ngày chấm dứt do phí chưa được xác nhận. Mốc danh nghĩa không dùng để tính lịch. ':r.st===3?'Ngày dự kiến đã qua nhưng nguồn vẫn ghi Active. ':'')+'Kiểm tra lại đăng bạ tại từng lãnh thổ trước khi khai thác.</p><div class="flex"><a class="btn primary" target="_blank" rel="noopener" href="https://patents.google.com/patent/'+id+'/en">Hồ sơ gốc ↗</a><a class="btn" target="_blank" rel="noopener" href="https://patents.google.com/patent/'+id+'/en#claims">Yêu cầu bảo hộ ↗</a><a target="_blank" rel="noopener" href="https://worldwide.espacenet.com/patent/search?q=pn%3D'+id+'">Espacenet ↗</a></div>';
 $('detail').showModal();$('detail').scrollTop=0
 }
@@ -86,6 +89,7 @@ $('help').onclick=()=>{$('method').open=true;$('method').scrollIntoView()};
 let timer;$('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>render(),140)};
 for(let id of ['status','country','org','period','sort'])$(id).onchange=()=>{if(id==='period'||id==='status')year='';render()};
 document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;
+if('st'in d){let prev=$('status').value;clearAll();$('status').value=prev===d.st?'':d.st;render()}
 if('topic'in d){tag=d.topic;render()}
 if(d.year){year=year===d.year?'':d.year;render()}
 if(d.open)location.hash=d.open;
